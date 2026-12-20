@@ -1,0 +1,20 @@
+name: Feature request
+description: Suggest an idea or an improvement for CECBridge.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: Describe the task or the problem, not only the solution. This helps us find the best way to solve it.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How would you like CECBridge to help?
+  - type: input
+    id: tv
+    attributes:
+      label: TV brand and model (if it matters)
+      placeholder: "LG OLED C3"
